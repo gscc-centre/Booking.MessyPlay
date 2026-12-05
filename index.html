@@ -211,7 +211,7 @@
     .receipt-row span:first-child { color: #555; }
     .receipt-row span:last-child { font-weight: 700; color: #222; text-align: right; }
     .status-saved { color: #169873 !important; }
-    
+
     .reminder-box {
       background-color: #FFFDF0;
       border-left: 4px solid #F4A261;
@@ -350,7 +350,7 @@
         </div>
       </div>
 
-      <button type="submit" class="submit-btn" id="submitBtn">Sahkan Tempahan Now! 🚀</button>
+      <button type="submit" class="submit-btn" id="submitBtn">Sahkan Tempahan Now!</button>
       <div id="statusMsg"></div>
     </form>
   </div>
@@ -365,7 +365,7 @@
 
     <div class="receipt-row">
       <span id="rcpLblStatus">Status:</span>
-      <span class="status-saved" id="rcpValStatus">BERJAYA DISIMPAN ✓</span>
+      <span class="status-saved" id="rcpValStatus">BERJAYA DISIMPAN</span>
     </div>
     <div class="receipt-row">
       <span id="rcpLblName">Nama Pelajar:</span>
@@ -387,7 +387,7 @@
     <div class="dashed-line"></div>
 
     <div class="reminder-box">
-      <div class="reminder-title" id="rcpReminderTitle">🌟 Peringatan Mesra 🌟</div>
+      <div class="reminder-title" id="rcpReminderTitle">Peringatan Mesra</div>
       <ul class="reminder-list" id="rcpReminderList">
         <li>Sila hadir mengikut masa yang telah ditempah</li>
         <li>Anak-anak adalah di bawah tanggungjawab dan pengawasan penuh ibu bapa/penjaga sepanjang aktiviti berlangsung.</li>
@@ -395,20 +395,20 @@
         <li>Tiada penukaran tarikh/masa dibenarkan</li>
         <li>Sila jaga kebersihan bersama.</li>
       </ul>
-      <div class="reminder-thanks" id="rcpThanks">🌹 Terima kasih atas kerjasama ibu bapa/penjaga. 🌹</div>
+      <div class="reminder-thanks" id="rcpThanks">Terima kasih atas kerjasama ibu bapa/penjaga.</div>
     </div>
 
     <div class="admin-note" id="rcpAdminNote">
       Sila beri bukti resit pembayaran dan resit tempahan di WhatsApp <a href="https://wa.me/60123422557" target="_blank">+60123422557</a> untuk memudahkan pihak admin membuat semakan. Terima kasih!
     </div>
 
-    <a href="#" target="_blank" class="wa-btn" id="waDirectBtn">📲 Hantar ke WhatsApp Admin</a>
+    <a href="#" target="_blank" class="wa-btn" id="waDirectBtn">Hantar ke WhatsApp Admin</a>
     <button type="button" class="new-booking-btn" id="btnNewBooking" onclick="location.reload()">+ Buat Tempahan Baharu</button>
   </div>
 </div>
 
 <script>
-  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwDCx6PUYF6D-M8obuUfc5ffQRZNYQ4bJcu0XkP7C9ESWMPQdRk90lgqvkTR2TX4Mxqbg/exec';
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxnNtneGP1kv_2mHDIR41p9Mm3MIj4y1QKGWOUJ3ekfQsY1XBd_1MyqmcpPB3LEnAgncg/exec';
   const WHATSAPP_ADMIN = '60123422557';
 
   let currentLang = 'BM';
@@ -430,19 +430,19 @@
       phPhone: 'Contoh: 0123456789',
       lblEmail: 'Emel (Opsional)',
       lblReceipt: 'Sahkan Bayaran (Upload Resit)',
-      submitBtn: 'Sahkan Tempahan Now! 🚀',
+      submitBtn: 'Sahkan Tempahan Now!',
       checking: 'Menyemak kekosongan slot...',
       processing: 'Sedang Memproses Tempahan...',
       uploading: 'Sila tunggu sebentar, resit sedang dimuat naik...',
       bookedTag: ' (PENUH)',
       rcpTitle: 'RESIT TEMPAHAN',
       rcpLblStatus: 'Status:',
-      rcpValStatus: 'BERJAYA DISIMPAN ✓',
+      rcpValStatus: 'BERJAYA DISIMPAN',
       rcpLblName: 'Nama Pelajar:',
       rcpLblPhone: 'No. Telefon:',
       rcpLblDate: 'Tarikh Sesi:',
       rcpLblSlot: 'Slot Pilihan:',
-      rcpReminderTitle: '🌟 Peringatan Mesra 🌟',
+      rcpReminderTitle: 'Peringatan Mesra',
       reminders: [
         'Sila hadir mengikut masa yang telah ditempah',
         'Anak-anak adalah di bawah tanggungjawab dan pengawasan penuh ibu bapa/penjaga sepanjang aktiviti berlangsung.',
@@ -450,9 +450,9 @@
         'Tiada penukaran tarikh/masa dibenarkan',
         'Sila jaga kebersihan bersama.'
       ],
-      rcpThanks: '🌹 Terima kasih atas kerjasama ibu bapa/penjaga. 🌹',
+      rcpThanks: 'Terima kasih atas kerjasama ibu bapa/penjaga.',
       rcpAdminNote: 'Sila beri bukti resit pembayaran dan resit tempahan di WhatsApp <a href="https://wa.me/60123422557" target="_blank">+60123422557</a> untuk memudahkan pihak admin membuat semakan. Terima kasih!',
-      waBtn: '📲 Hantar ke WhatsApp Admin',
+      waBtn: 'Hantar ke WhatsApp Admin',
       newBooking: '+ Buat Tempahan Baharu'
     },
     EG: {
@@ -469,19 +469,19 @@
       phPhone: 'Example: 0123456789',
       lblEmail: 'Email (Optional)',
       lblReceipt: 'Confirm Payment (Upload Receipt)',
-      submitBtn: 'Confirm Booking Now! 🚀',
+      submitBtn: 'Confirm Booking Now!',
       checking: 'Checking slot availability...',
       processing: 'Processing Booking...',
       uploading: 'Please wait, uploading payment receipt...',
       bookedTag: ' (FULL)',
       rcpTitle: 'BOOKING RECEIPT',
       rcpLblStatus: 'Status:',
-      rcpValStatus: 'SUCCESSFULLY SAVED ✓',
+      rcpValStatus: 'SUCCESSFULLY SAVED',
       rcpLblName: 'Student Name:',
       rcpLblPhone: 'Phone No.:',
       rcpLblDate: 'Session Date:',
       rcpLblSlot: 'Selected Slot:',
-      rcpReminderTitle: '🌟 Friendly Reminder 🌟',
+      rcpReminderTitle: 'Friendly Reminder',
       reminders: [
         'Please arrive according to the booked time',
         'Children are under the full responsibility and supervision of parents/guardians throughout the activity.',
@@ -489,9 +489,9 @@
         'No change of date/time is allowed',
         'Please keep the area clean together.'
       ],
-      rcpThanks: '🌹 Thank you for your cooperation, parents/guardians. 🌹',
+      rcpThanks: 'Thank you for your cooperation, parents/guardians.',
       rcpAdminNote: 'Please provide proof of payment receipt and booking receipt on WhatsApp <a href="https://wa.me/60123422557" target="_blank">+60123422557</a> for admin verification. Thank you!',
-      waBtn: '📲 Send to Admin WhatsApp',
+      waBtn: 'Send to Admin WhatsApp',
       newBooking: '+ Make Another Booking'
     }
   };
@@ -631,13 +631,14 @@
         document.getElementById('rcpValDate').innerText = payload.tarikh;
         document.getElementById('rcpValSlot').innerText = `${payload.slot} (${payload.sesi})`;
 
-        const waText = `🎨 *RESIT TEMPAHAN MESSY PLAY GSCc*\n` +
-          `Status: *BERJAYA DISIMPAN ✓*\n\n` +
-          `👤 *Nama Pelajar:* ${payload.nama}\n` +
-          `📞 *No. Telefon:* ${payload.telefon}\n` +
-          `📅 *Tarikh Sesi:* ${payload.tarikh}\n` +
-          `🎟️ *Slot Pilihan:* ${payload.slot} (${payload.sesi})\n` +
-          `🧾 *Bukti Resit Bayaran:* Telah dimuat naik ke Google Drive\n\n` +
+        const waText =
+          `*RESIT TEMPAHAN MESSY PLAY GSCc*\n` +
+          `Status: *BERJAYA DISIMPAN*\n\n` +
+          `Nama Pelajar: *${payload.nama}*\n` +
+          `No. Telefon: *${payload.telefon}*\n` +
+          `Tarikh Sesi: *${payload.tarikh}*\n` +
+          `Slot Pilihan: *${payload.slot} (${payload.sesi})*\n` +
+          `Bukti Resit Bayaran: Telah dimuat naik ke Google Drive\n\n` +
           `Terima kasih!`;
 
         const waUrl = `https://wa.me/${WHATSAPP_ADMIN}?text=${encodeURIComponent(waText)}`;
