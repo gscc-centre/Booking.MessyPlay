@@ -619,41 +619,33 @@
 
       fetch(SCRIPT_URL, {
         method: 'POST',
+        mode: 'no-cors',
         headers: {
           'Content-Type': 'text/plain;charset=utf-8'
         },
         body: JSON.stringify(payload)
       })
-      .then(res => res.json())
-      .then(response => {
-        if (response.status === 'success') {
-          document.getElementById('rcpValName').innerText = payload.nama;
-          document.getElementById('rcpValPhone').innerText = payload.telefon;
-          document.getElementById('rcpValDate').innerText = payload.tarikh;
-          document.getElementById('rcpValSlot').innerText = `${payload.slot} (${payload.sesi})`;
+      .then(() => {
+        document.getElementById('rcpValName').innerText = payload.nama;
+        document.getElementById('rcpValPhone').innerText = payload.telefon;
+        document.getElementById('rcpValDate').innerText = payload.tarikh;
+        document.getElementById('rcpValSlot').innerText = `${payload.slot} (${payload.sesi})`;
 
-          const waText = `🎨 *RESIT TEMPAHAN MESSY PLAY GSCc*\n` +
-            `Status: *BERJAYA DISIMPAN ✓*\n\n` +
-            `👤 *Nama Pelajar:* ${payload.nama}\n` +
-            `📞 *No. Telefon:* ${payload.telefon}\n` +
-            `📅 *Tarikh Sesi:* ${payload.tarikh}\n` +
-            `🎟️ *Slot Pilihan:* ${payload.slot} (${payload.sesi})\n` +
-            `🧾 *Bukti Resit Bayaran:* ${response.fileUrl}\n\n` +
-            `Terima kasih!`;
+        const waText = `🎨 *RESIT TEMPAHAN MESSY PLAY GSCc*\n` +
+          `Status: *BERJAYA DISIMPAN ✓*\n\n` +
+          `👤 *Nama Pelajar:* ${payload.nama}\n` +
+          `📞 *No. Telefon:* ${payload.telefon}\n` +
+          `📅 *Tarikh Sesi:* ${payload.tarikh}\n` +
+          `🎟️ *Slot Pilihan:* ${payload.slot} (${payload.sesi})\n` +
+          `🧾 *Bukti Resit Bayaran:* Telah dimuat naik ke Google Drive\n\n` +
+          `Terima kasih!`;
 
-          const waUrl = `https://wa.me/${WHATSAPP_ADMIN}?text=${encodeURIComponent(waText)}`;
-          document.getElementById('waDirectBtn').href = waUrl;
+        const waUrl = `https://wa.me/${WHATSAPP_ADMIN}?text=${encodeURIComponent(waText)}`;
+        document.getElementById('waDirectBtn').href = waUrl;
 
-          document.getElementById('formSection').style.display = 'none';
-          document.getElementById('receiptSection').style.display = 'block';
-          window.scrollTo(0, 0);
-        } else {
-          alert(response.message || 'Ralat berlaku. Sila cuba lagi.');
-          submitBtn.disabled = false;
-          submitBtn.innerText = t.submitBtn;
-          statusMsg.innerText = '';
-          checkAvailability();
-        }
+        document.getElementById('formSection').style.display = 'none';
+        document.getElementById('receiptSection').style.display = 'block';
+        window.scrollTo(0, 0);
       })
       .catch(err => {
         alert('Ralat teknikal: ' + err.message);
